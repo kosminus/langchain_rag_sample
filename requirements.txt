@@ -1,0 +1,8 @@
+gradio>=6.13
+langchain>=1.2
+langchain-community>=0.4
+langchain-chroma>=1.1
+langchain-ollama>=1.1
+langchain-openai>=1.1
+langsmith>=0.7
+pypdf>=6.0
